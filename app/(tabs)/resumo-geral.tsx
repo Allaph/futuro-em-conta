@@ -46,7 +46,7 @@ export default function ResumoGeralScreen() {
   const mercadoMaisFrequente =
     Object.entries(mercadosAgrupados).sort((a, b) => b[1] - a[1])[0]?.[0] ?? 'Nenhum';
 
-  const ultimaCompra = compras[0];
+  const ultimaCompra = compras[compras.length - 1];
 
   return (
     <SafeAreaView style={styles.container}>
