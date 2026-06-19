@@ -3,7 +3,6 @@ import React from 'react';
 
 import { HapticTab } from '@/components/haptic-tab';
 import { IconSymbol } from '@/components/ui/icon-symbol';
-import { Colors } from '@/constants/theme';
 import { useColorScheme } from '@/hooks/use-color-scheme';
 
 export default function TabLayout() {
@@ -56,6 +55,46 @@ export default function TabLayout() {
           title: 'Resumo',
           tabBarIcon: ({ color }) => (
             <IconSymbol size={26} name="chart.bar.fill" color={color} />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
+        name="cadastrar"
+        options={{
+          title: 'Cadastrar',
+          tabBarIcon: ({ color }) => (
+            <IconSymbol size={26} name="plus.circle.fill" color={color} />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
+        name="detalhes"
+        options={{
+          title: 'Detalhes',
+          tabBarIcon: ({ color }) => (
+            <IconSymbol size={26} name="doc.text.fill" color={color} />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
+        name="comparacao-mes"
+        options={{
+          title: 'Comparação por mês',
+          tabBarIcon: ({ color }) => (
+            <IconSymbol size={26} name="calendar.circle.fill" color={color} />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
+        name="comparacao-produto"
+        options={{
+          title: 'Comparação por produto',
+          tabBarIcon: ({ color }) => (
+            <IconSymbol size={26} name="cart.fill" color={color} />
           ),
         }}
       />
